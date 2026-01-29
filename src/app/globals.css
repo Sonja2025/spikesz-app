@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  /* Calm Authority Palette */
+  --warm-stone: #F4F3EF;
+  --charcoal: #2B2F33;
+  --slate-blue: #1F3A4A;
+  --sage-green: #6F8F7A;
+  --accent-clay: #C07A5A;
+}
+
+@theme inline {
+  --color-warm-stone: var(--warm-stone);
+  --color-charcoal: var(--charcoal);
+  --color-slate-blue: var(--slate-blue);
+  --color-sage-green: var(--sage-green);
+  --color-accent-clay: var(--accent-clay);
+  
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--warm-stone);
+  color: var(--charcoal);
+  font-family: var(--font-sans);
+}
